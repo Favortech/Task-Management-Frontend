@@ -1,6 +1,6 @@
 # Task Management – Frontend
 
-React + TypeScript single-page app for the Task Management assessment. It talks to the Express/SQL Server API in the companion repository, **Task Management Backend**.
+React + TypeScript single-page app for the Task Management assessment. It talks to the Express/SQL Server API in the companion repository: [Task-Management-Backend](https://github.com/Favortech/Task-Management-Backend).
 
 ## Features
 
