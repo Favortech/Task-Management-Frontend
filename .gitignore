@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment files (contain passwords) – but keep the example file
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs, OS and editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
